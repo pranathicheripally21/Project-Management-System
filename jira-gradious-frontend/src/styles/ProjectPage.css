@@ -1,0 +1,210 @@
+
+.project-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.project-container h2,
+.project-container h3 {
+  color: #1976d2;
+  border-left: 4px solid #1976d2;
+  padding-left: 8px;
+  margin-bottom: 18px;
+}
+
+
+.project-form {
+  display: flex;
+  /* grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); */
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-direction: row;
+}
+
+.project-form select,
+.project-form input,
+.project-form button {
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+
+
+.project-form select:focus,
+.project-form input:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 0 2px rgba(41, 128, 185, 0.15);
+}
+
+
+.add-btn {
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.add-btn:hover {
+  background: #1f6390;
+}
+
+.projects-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.projects-table th,
+.projects-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eaeaea;
+  text-align: left;
+}
+
+.projects-table th {
+  background: #f5f7fa;
+  font-weight: 600;
+  color: #1976d2;
+  font-size: 15px;
+}
+
+
+.projects-table tr:hover {
+  background: #f9fcff;
+}
+
+
+.projects-table td button {
+  margin-left: 6px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  min-width: 60px;
+  text-align: center;
+}
+
+
+.edit-btn {
+  background: #27ae60;
+  color: #fff;
+  margin-right: 5px;
+}
+.edit-btn:hover {
+  background: #1e874b;
+}
+
+
+.delete-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+
+.save-btn {
+  background: #3498db;
+  color: #fff;
+}
+.save-btn:hover {
+  background: #2c80b4;
+}
+
+.cancel-btn {
+  background: #95a5a6;
+  color: #fff;
+}
+.cancel-btn:hover {
+  background: #7f8c8d;
+}
+
+
+@media (max-width: 768px) {
+  .projects-form {
+    grid-template-columns: 1fr;
+  }
+
+  /* .project-table th,
+  .project-table td {
+    font-size: 16px;
+    padding: 8px;
+  } */
+
+  .projects-table td button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+} 
+.projects-table td{
+  font-size: 14px;
+}
+
+.members-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100%;
+  background-color: #ffffff;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+  overflow-y: auto;
+  transform: translateX(0);
+  transition: transform 0.3s ease-in-out;
+  z-index: 1000;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.members-sidebar .sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.members-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.members-sidebar li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  background: #f5f7fa;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.members-sidebar li button {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.members-sidebar li button:hover {
+  background: #c0392b;
+}

@@ -1,0 +1,135 @@
+/* General
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #007bff;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logout {
+  cursor: pointer;
+  font-weight: bold;
+  color: #ffdddd;
+}
+
+.user-role {
+  font-size: 0.9em;
+  background: white;
+  color: #007bff;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-left: 10px;
+}
+
+/* Pages */
+/* .page-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+h2 {
+  color: #333;
+} */
+
+/* Forms */
+/* .form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 8px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+} */
+
+/* Tasks */
+/* .task-list {
+  display: grid;
+  gap: 12px;
+}
+
+.task-card {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+} */
+
+/* Sprints */
+/* .sprint-list {
+  display: grid;
+  gap: 12px;
+}
+
+.sprint-card {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+} */
+
+/* Login */
+/* .login-container {
+  max-width: 350px;
+  margin: 100px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 15px;
+}
+
+.login-container input,
+.login-container select {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.login-container button {
+  width: 100%;
+}  */
